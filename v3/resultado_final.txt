@@ -1,0 +1,27 @@
+PREDICCION FINAL DEMANDA MAXIMA VESPERTINA JULIO 2025
+==================================================
+
+MODELO SELECCIONADO: XGBoost
+R2 validacion: 0.9787
+MAE: 67.98 MW
+
+PREDICCION PRINCIPAL:
+Fecha del maximo: 2025-07-07 19:00:00
+Hora: 19:00
+Demanda maxima predicha: 7435.62 MW
+
+Estadisticas horario vespertino julio 2025:
+Promedio: 7184.48 MW
+Minimo: 6569.20 MW
+Maximo: 7435.62 MW
+Desviacion estandar: 189.91 MW
+
+COMPARACION DE MODELOS:
+Random Forest: R2 = 0.9733, MAE = 74.66
+XGBoost: R2 = 0.9787, MAE = 67.98
+Gradient Boosting: R2 = 0.9592, MAE = 93.20
+Ridge: R2 = 0.9559, MAE = 96.66
+
+Datos entrenamiento: 42237 registros
+Periodo entrenamiento: 2023-02-02 01:30:00 a 2025-06-30 23:30:00
+Caracteristicas utilizadas: 16

@@ -1,0 +1,34 @@
+REPORTE MODELO SARIMA - DEMANDA VESPERTINA JULIO 2025
+============================================================
+
+CONFIGURACION:
+- Datos entrenamiento: 10560 dias
+- Periodo entrenamiento: 2023-02-01 18:00:00 a 2025-06-29 23:30:00
+- Datos prueba: 384 dias
+- Frecuencia: Diaria (promedio vespertino)
+
+ANALISIS DE ESTACIONARIEDAD:
+- ADF Statistic: -7.2191
+- p-value: 0.0000
+- Serie es estacionaria
+
+MODELO SARIMA:
+- Parametros ARIMA: (1, 0, 2)
+- Parametros estacionales: (1, 0, 0, 7)
+- AIC: 10.00
+- BIC: 46.32
+- Prediccion maxima: 0.00 MW
+- Fecha maxima: 2025-07-01 00:00:00
+- Intervalo confianza: [nan, nan] MW
+
+EVALUACION EN DATOS DE PRUEBA:
+SARIMA:
+  MAE: 7275.05 MW
+  RMSE: 7280.17 MW
+  R2: -711.1355
+
+ESTADISTICAS DE LA SERIE:
+- Demanda promedio: 7208.45 MW
+- Demanda maxima: 8034.49 MW
+- Demanda minima: 5507.28 MW
+- Desviacion estandar: 321.41 MW

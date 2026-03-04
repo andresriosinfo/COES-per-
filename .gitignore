@@ -1,0 +1,35 @@
+# Script con token (no subir)
+subir_github_con_token.ps1
+
+# Mockups y material de informes (no subir al repo del modelo)
+Mockup/
+generar_mockup_predicciones.py
+v4/generar_mockups.py
+reportes/evolucion_precision_grafico.png
+reportes/evolucion_precision_tabla.png
+precision_modelos_mockup.png
+
+# Datos generados (opcional: descomenta si no quieres versionar CSVs dinámicos)
+# datasets_dinamicos/
+# datos_dinamicos_julio/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Salidas del modelo (CSVs de predicciones, etc.)
+predicciones_*.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

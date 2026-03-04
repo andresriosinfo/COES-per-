@@ -1,0 +1,30 @@
+REPORTE MODELO SERIES TEMPORALES SIMPLE - DEMANDA VESPERTINA JULIO 2025
+===========================================================================
+
+CONFIGURACION:
+- Datos entrenamiento: 10560 dias
+- Periodo entrenamiento: 2023-02-01 18:00:00 a 2025-06-29 23:30:00
+- Metodo: Tendencia + Estacionalidad
+
+ANALISIS DE TENDENCIA:
+- Pendiente: 0.04 MW por dia
+- Intercepto: 7015.13 MW
+
+ESTACIONALIDAD SEMANAL:
+- Lunes: 7242.82 MW
+- Martes: 7279.41 MW
+- Miércoles: 7243.01 MW
+- Jueves: 7267.73 MW
+- Viernes: 7262.28 MW
+- Sábado: 7166.39 MW
+- Domingo: 6998.38 MW
+
+PREDICCION PRINCIPAL:
+- Fecha maxima: 2025-07-29 00:00:00
+- Demanda maxima: 7119.21 MW
+
+ESTADISTICAS JULIO 2025:
+- Promedio: 7053.21 MW
+- Minimo: 6837.35 MW
+- Maximo: 7119.21 MW
+- Desviacion estandar: 90.86 MW

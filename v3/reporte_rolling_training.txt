@@ -1,0 +1,32 @@
+REPORTE ENTRENAMIENTO ROLLING WINDOW DEMOSTRATIVO
+============================================================
+
+Configuracion:
+- Fechas de reentrenamiento: 13 meses
+- Periodo: 2024-07-01 00:00:00 a 2025-06-26 00:00:00
+- Frecuencia: Cada 30 dias
+- Modelos evaluados: 1
+
+PREDICCIONES FINALES (ULTIMO REENTRENAMIENTO):
+--------------------------------------------------
+XGBoost:
+  Demanda maxima: 7310.88 MW
+  Fecha maximo: 2025-07-21 19:00:00
+  Hora maximo: 19:00
+  R2 score: 0.9727
+  MAE: 77.25 MW
+  Datos entrenamiento: 41,998
+
+EVOLUCION DE PREDICCIONES POR MODELO:
+----------------------------------------
+XGBoost:
+  Prediccion inicial: 7225.45 MW
+  Prediccion final: 7310.88 MW
+  Cambio total: 85.43 MW
+  Rango: 7225.45 - 7330.00 MW
+  Desviacion: 28.81 MW
+  R2 inicial: 0.9697
+  R2 final: 0.9727
+  Datos inicial: 24,718
+  Datos final: 41,998
+

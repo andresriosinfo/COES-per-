@@ -1,0 +1,18 @@
+PREDICCION DEMANDA MAXIMA VESPERTINA JULIO 2025
+==============================================
+
+Fecha del maximo: 2025-07-07 20:30:00
+Hora: 20:00
+Demanda maxima predicha: 7362.62 MW
+
+Estadisticas horario vespertino julio 2025:
+Promedio: 7147.35 MW
+Minimo: 6614.87 MW
+Maximo: 7362.62 MW
+Desviacion estandar: 177.76 MW
+
+Modelo utilizado: Random Forest
+R2 validacion: 0.9736
+MAE: 74.18 MW
+Datos entrenamiento: 42237 registros
+Periodo entrenamiento: 2023-02-02 01:30:00 a 2025-06-30 23:30:00

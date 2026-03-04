@@ -1,0 +1,65 @@
+PREDICCIONES DE TODOS LOS MODELOS - DEMANDA VESPERTINA JULIO 2025
+======================================================================
+
+RESUMEN DE MAXIMOS POR MODELO:
+----------------------------------------
+XGBoost:
+  Fecha: 2025-07-07 19:00:00
+  Hora: 19:00
+  Demanda maxima: 7435.62 MW
+  R2 validacion: 0.9787
+  MAE: 67.98 MW
+
+Random Forest:
+  Fecha: 2025-07-07 20:00:00
+  Hora: 20:00
+  Demanda maxima: 7352.96 MW
+  R2 validacion: 0.9733
+  MAE: 74.66 MW
+
+Ridge:
+  Fecha: 2025-07-28 19:30:00
+  Hora: 19:00
+  Demanda maxima: 7345.90 MW
+  R2 validacion: 0.9559
+  MAE: 96.66 MW
+
+Gradient Boosting:
+  Fecha: 2025-07-07 19:00:00
+  Hora: 19:00
+  Demanda maxima: 7302.24 MW
+  R2 validacion: 0.9592
+  MAE: 93.20 MW
+
+ESTADISTICAS POR MODELO:
+------------------------------
+Random Forest:
+  Promedio: 7147.90 MW
+  Minimo: 6620.87 MW
+  Maximo: 7352.96 MW
+  Desviacion: 175.79 MW
+
+XGBoost:
+  Promedio: 7184.48 MW
+  Minimo: 6569.20 MW
+  Maximo: 7435.62 MW
+  Desviacion: 189.91 MW
+
+Gradient Boosting:
+  Promedio: 7138.88 MW
+  Minimo: 6677.92 MW
+  Maximo: 7302.24 MW
+  Desviacion: 162.41 MW
+
+Ridge:
+  Promedio: 7152.29 MW
+  Minimo: 6640.47 MW
+  Maximo: 7345.90 MW
+  Desviacion: 177.60 MW
+
+COMPARACION DE RENDIMIENTO:
+------------------------------
+Random Forest: R2 = 0.9733, MAE = 74.66 MW
+XGBoost: R2 = 0.9787, MAE = 67.98 MW
+Gradient Boosting: R2 = 0.9592, MAE = 93.20 MW
+Ridge: R2 = 0.9559, MAE = 96.66 MW
